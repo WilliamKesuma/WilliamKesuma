@@ -1,16 +1,17 @@
 <div align="Leading">
 
-# 👋 Hi! Im William
+# 👋 Hi! I'm William
 
-Developer trained through the Apple Developer Academy @ UC Indonesia, focused on building polished, production-ready apps with Swift & SwiftUI.
+Business Analyst with an Information Systems background (S.Kom, Cum Laude, Universitas Ciputra). I turn business requirements into specs developers can build, and I'm aiming for ERP functional consulting and implementation work.
 
-I shipped 5+ apps across iOS, iPadOS, and macOS during the Academy, averaging a 4.8/5 pilot satisfaction score. My favorite build is Menata, which uses RoomPlan, Object Capture, and RealityKit to let interior designers scan and arrange rooms in 3D.
+- **Business analysis** — at AXRAIL.AI I refined a client PRD into functional requirements, user stories and acceptance criteria, and prepared the blueprint, Functional Design Document and test scenarios for a Gadget Management System that earned Best Team recognition.
+- **Project delivery** — at Apple Developer Academy @ UC I served as Project Manager for 4 of six Swift app projects, coordinating teams of 5–6 through sprint planning, development and UAT.
+- **Data** — at Project Art Group I analyzed three years of financial and operational data across 100+ events and 78 client organizations to surface trends, data gaps and insights for pricing and KPIs.
+- **ERP** — completed SAP SCM600 training (Business Processes in Sales Order Management) and building on ERP fundamentals.
 
-Beyond mobile, I bring full-stack range — AWS serverless architecture and time-series forecasting — so I can work closely with backend and data teams while owning the iOS experience end to end.
+My technical background supports all of this. I've been building software since 2022, starting with C# desktop apps at university. At the Academy I contributed to six Swift app projects, including **CatatIn**, which is published on the App Store, and I built a serverless AWS Command Center (Lambda, DynamoDB, Cognito, SQS, S3) as a self-directed project. That means I can work closely with developers and talk about systems from both the business and the engineering side.
 
-I'm also deliberately growing alongside AI tooling — using models like Claude, Gemini, and Copilot inside AI-native editors (Antigravity, Cursor) to move faster, and shipping to Vercel to close the loop from prototype to production.
-
-`📦 5+ shipped projects` &nbsp;·&nbsp; `🛠️ 3 years building` &nbsp;·&nbsp; `🎓 GPA 3.71 / 4.0`
+`📦 six Swift app projects` &nbsp;·&nbsp; `🛠️ Building software since 2022, starting with C# desktop apps at university` &nbsp;·&nbsp; `🎓 GPA 3.71 / 4.0`
 
 </div>
 
@@ -20,8 +21,7 @@ I'm also deliberately growing alongside AI tooling — using models like Claude,
 
 | Project | Stack | Description |
 |---------|-------|-------------|
-| 🧾 **[CatatIn](https://github.com/WilliamKesuma/CatatIn)** | <img src="https://img.shields.io/badge/Swift-F54A2A?logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/SwiftUI-F54A2A?logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white"/>| MacOS app ull-stack application designed to streamline transaction recording, project budgeting, receipt/PDF parsing, and financial management using automated AI microservices and a native mobile interface. |
-| 🏠 **[Menata](https://github.com/WilliamKesuma/Menata)** | <img src="https://img.shields.io/badge/Swift-F54A2A?logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white"/> <img src="https://img.shields.io/badge/RealityKit-000000?logo=apple&logoColor=white"/>| iOS app for interior designers to scan rooms and arrange 3D furniture models using Object Capture and RealityKit. |
+| 🧾 **[CatatIn](https://github.com/WilliamKesuma/CatatIn)** | <img src="https://img.shields.io/badge/Swift-F54A2A?logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/SwiftUI-F54A2A?logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white"/>| MacOS app and full-stack application designed to streamline transaction recording, project budgeting, receipt/PDF parsing, and financial management using automated AI microservices and a native mobile interface. |
 | 🤖 **[JATA](https://github.com/WilliamKesuma/JATA)** | <img src="https://img.shields.io/badge/Next.js_16-000000?logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?logo=google&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?logo=tailwindcss&logoColor=white"/> | AI-powered CV parser and application assistant that extracts structured experience banks and synthesizes tailored job summaries and cover emails. |
 
 ---
